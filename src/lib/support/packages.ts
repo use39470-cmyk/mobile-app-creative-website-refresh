@@ -13,34 +13,34 @@ export const packages: Record<string, ServicePackage> = {
     "price": 1999
   },
   "mobile-app-starter": {
-    "name": "Starter App Package",
+    "name": "Basic App Package",
     "service": "Mobile App",
-    "price": 7500
+    "price": 1999
   },
   "mobile-app-professional": {
     "name": "Professional App Package",
     "service": "Mobile App",
-    "price": 15000
+    "price": 4999
   },
   "mobile-app-premium": {
-    "name": "Enterprise App Package",
+    "name": "Premium App Package",
     "service": "Mobile App",
-    "price": 35000
+    "price": 6999
   },
   "3d-website-design-starter": {
-    "name": "Starter Website Package",
-    "service": "3D Website Design",
-    "price": 1500
+    "name": "Basic Website Package",
+    "service": "Website Design",
+    "price": 499
   },
   "3d-website-design-professional": {
-    "name": "Professional 3D Website Package",
-    "service": "3D Website Design",
-    "price": 4500
+    "name": "Professional Website Package",
+    "service": "Website Design",
+    "price": 999
   },
   "3d-website-design-premium": {
-    "name": "Premium Immersive Website Package",
-    "service": "3D Website Design",
-    "price": 12000
+    "name": "Premium Website Package",
+    "service": "Website Design",
+    "price": 1499
   },
   "video-production-starter": {
     "name": "Starter Video Package",
@@ -112,6 +112,46 @@ export const packages: Record<string, ServicePackage> = {
     "name": "Premium AI Package",
     "service": "AI Automation",
     "price": 3999
+  },
+  "mobile-app-startup": {
+    "name": "Startup App Package",
+    "service": "Mobile App",
+    "price": 2999
+  },
+  "mobile-app-business-elite": {
+    "name": "Business Elite Package",
+    "service": "Mobile App",
+    "price": 8999
+  },
+  "mobile-app-ultimate": {
+    "name": "Ultimate App Package",
+    "service": "Mobile App",
+    "price": 11999
+  },
+  "3d-website-design-ultimate": {
+    "name": "Ultimate Website Package",
+    "service": "Website Design",
+    "price": 2499
+  },
+  "e-commerce-starter": {
+    "name": "Basic E-Commerce Package",
+    "service": "E-Commerce",
+    "price": 999
+  },
+  "e-commerce-professional": {
+    "name": "Professional E-Commerce Package",
+    "service": "E-Commerce",
+    "price": 1999
+  },
+  "e-commerce-premium": {
+    "name": "Premium E-Commerce Package",
+    "service": "E-Commerce",
+    "price": 3499
+  },
+  "e-commerce-ultimate": {
+    "name": "Ultimate E-Commerce Package",
+    "service": "E-Commerce",
+    "price": 5999
   }
 };
 export function resolvePackage(id: string | undefined) { return id && Object.hasOwn(packages, id) ? packages[id] : undefined; }

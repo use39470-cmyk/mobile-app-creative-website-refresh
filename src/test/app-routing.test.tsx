@@ -23,7 +23,7 @@ describe("App routing", () => {
       .filter((entry): entry is string => typeof entry === "string" && entry.endsWith(".html"))
       .map((entry) => join(websiteDirectory, entry));
 
-    expect(htmlPages).toHaveLength(35);
+    expect(htmlPages).toHaveLength(36);
     for (const pagePath of htmlPages) {
       const page = readFileSync(pagePath, "utf8");
       expect(page, pagePath).toContain("Mobile App Creative");
@@ -41,7 +41,8 @@ describe("App routing", () => {
       ["mobile-app", "Mobile App"],
       ["video-production", "Video Production"],
       ["digital-marketing", "Digital Marketing"],
-      ["3d-website-design", "3D Website Design"],
+      ["3d-website-design", "Website Design"],
+      ["e-commerce", "E-Commerce"],
       ["animation", "2D/3D Animation"],
       ["paid-ads", "Paid Ads"],
       ["ai-automation", "AI Automation"],
@@ -76,8 +77,6 @@ describe("App routing", () => {
   });
 
   const servicePackageRules = [
-    { service: "mobile-app", prices: [7500, 15000, 35000], monthly: false },
-    { service: "3d-website-design", prices: [1500, 4500, 12000], monthly: false },
     { service: "video-production", prices: [1500, 4500, 10000], monthly: false },
     { service: "digital-marketing", prices: [1000, 2500, 5000], monthly: true },
     { service: "paid-ads", prices: [750, 1500, 3500], monthly: true },

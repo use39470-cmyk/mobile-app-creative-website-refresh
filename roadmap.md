@@ -24,3 +24,6 @@
 
 - [x] Fix Android homepage text sizing and navigation overlaps.
 - [x] Repair Services mobile loading/recovery and verify animation plus readable fallback.
+
+- [ ] Apply supplied mobile app, informative website and e-commerce packages; retain confirmed animation packages.
+- [ ] Verify package prices, scope, delivery and inquiry selections on desktop and mobile.

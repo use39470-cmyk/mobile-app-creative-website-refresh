@@ -78,3 +78,7 @@
 
 .package-grid--ai{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.package-grid--ai{grid-template-columns:1fr}}
+
+.package-grid--four{grid-template-columns:repeat(2,minmax(0,1fr))}
+.package-card .pricing-primary{white-space:normal;text-align:center;overflow-wrap:anywhere}
+@media(max-width:760px){.package-grid--four{grid-template-columns:1fr}}
