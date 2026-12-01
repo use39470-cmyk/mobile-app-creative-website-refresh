@@ -45,3 +45,4 @@ use the editor.
 - Keep mobile Services graphics initialization proximity-triggered and recover from timed-out loads by clearing the static state on success; this avoids competing with the opening scene and preserves animation on slower phones.
 
 - Keep informative website and e-commerce packages in separate pricing tabs and detail pages; this prevents page-based website scope from being confused with product-based storefront scope.
+- On phones, the homepage Works gallery uses native swipe with scroll-snap instead of the pinned 3D scroll, and the intro loader does not wait for the full page load event; both avoid mobile jank and slow first opens.
