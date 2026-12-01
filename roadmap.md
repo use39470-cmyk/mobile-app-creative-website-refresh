@@ -27,3 +27,5 @@
 
 - [ ] Apply supplied mobile app, informative website and e-commerce packages; retain confirmed animation packages.
 - [ ] Verify package prices, scope, delivery and inquiry selections on desktop and mobile.
+
+- [x] Compact the site footer into one small band on desktop and phones; verify every page type.

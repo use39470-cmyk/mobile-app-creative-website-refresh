@@ -46,3 +46,4 @@ use the editor.
 
 - Keep informative website and e-commerce packages in separate pricing tabs and detail pages; this prevents page-based website scope from being confused with product-based storefront scope.
 - On phones, the homepage Works gallery uses native swipe with scroll-snap instead of the pinned 3D scroll, and the intro loader does not wait for the full page load event; both avoid mobile jank and slow first opens.
+- Keep the site footer as one compact band (logo, contact, certification badges, social, copyright) styled only in the shared footer stylesheet, and hide its duplicate nav columns on phones because the fixed pill nav and menu panel already carry those links.
