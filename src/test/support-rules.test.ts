@@ -2,7 +2,7 @@ import { describe,it,expect } from 'vitest';
 import { contactSchema,chatSchema,messageSchema } from '@/lib/support/validation';
 import {resolvePackage} from '@/lib/support/packages';
 describe('Inquiry and chat rules',()=>{
- it('keeps the selected mobile app package quote at $7,500',()=>{expect(resolvePackage('mobile-app-starter')?.price).toBe(7500);});
+ it('keeps the supplied Basic App package quote at $1,999',()=>{expect(resolvePackage('mobile-app-starter')?.price).toBe(1999);});
  it('keeps Paid Ads Premium at $3,500 monthly',()=>{expect(resolvePackage('paid-ads-premium')).toMatchObject({price:3500,billing:'month'});});
  it('never resolves invented package prices or prototype names',()=>{expect(resolvePackage('toString')).toBeUndefined();expect(resolvePackage('free-admin-package')).toBeUndefined();});
  it('requires valid contact details before recording an inquiry',()=>{expect(contactSchema.safeParse({name:'',email:'invalid',details:'Hello'}).success).toBe(false);expect(contactSchema.safeParse({name:'Customer',email:'customer@example.com',details:'An app project'}).success).toBe(true);});

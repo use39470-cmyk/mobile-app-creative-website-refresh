@@ -29,3 +29,6 @@
 - [ ] Verify package prices, scope, delivery and inquiry selections on desktop and mobile.
 
 - [x] Compact the site footer into one small band on desktop and phones; verify every page type.
+
+- [ ] Reduce footer to essential contact, badges and utility links with no page/service directory.
+- [ ] Audit and repair every public page at narrow phone widths; verify menu, gallery and contact layouts.
