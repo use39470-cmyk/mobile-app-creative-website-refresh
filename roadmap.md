@@ -30,5 +30,8 @@
 
 - [x] Compact the site footer into one small band on desktop and phones; verify every page type.
 
-- [ ] Reduce footer to essential contact, badges and utility links with no page/service directory.
-- [ ] Audit and repair every public page at narrow phone widths; verify menu, gallery and contact layouts.
+- [x] Reduce footer to essential contact, badges and utility links with no page/service directory (superseded by the new reference).
+- [x] Audit and repair every public page at narrow phone widths; verify menu, gallery and contact layouts.
+- [x] Match the Orbit reference footer on desktop and mobile using the site's own content; verify 36 footers, links and expansion.
+- [x] Set the requested admin password through authenticated account access.
+- [ ] Verify fresh admin sign-in: blocked by the account's unconfirmed email; requested a confirmation email.

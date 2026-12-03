@@ -46,4 +46,4 @@ use the editor.
 
 - Keep informative website and e-commerce packages in separate pricing tabs and detail pages; this prevents page-based website scope from being confused with product-based storefront scope.
 - On phones, the homepage Works gallery uses native swipe with scroll-snap instead of the pinned 3D scroll, and the intro loader does not wait for the full page load event; both avoid mobile jank and slow first opens.
-- Keep shared footer presentation and responsive overrides in the stylesheet loaded by every imported page; this preserves the compiled layouts and keeps fixes consistent across the multipage site.
+- Keep the shared footer markup consistent across imported pages and scope its presentation to the shared stylesheet; native details provide accessible service expansion without extra animation scripts or altering page layouts.

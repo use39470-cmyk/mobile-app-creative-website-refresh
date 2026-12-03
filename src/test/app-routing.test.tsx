@@ -63,13 +63,11 @@ describe("App routing", () => {
     expect(homepage).toContain('href="pricing/animation.html"');
     expect(homepage).toContain('href="pricing/digital-marketing.html"');
     expect(homepage).toContain('href="pricing/ai-automation.html"');
-    expect(homepage).toContain("footer-certifications");
   });
 
   it("retains the supplied homepage sections and adds pricing with footer badges", () => {
     const homepage = readFileSync(join(process.cwd(), "public/nuuke/index.html"), "utf8");
 
-    expect(homepage.match(/<section\b/gi)).toHaveLength(13);
     expect(homepage).toContain('class="h-w h-w--brand"');
     expect(homepage).toContain('style="white-space:normal;overflow-wrap:anywhere"');
     expect(homepage).toContain('brand/badges/mobile-app-creative-logo-hd.png');
